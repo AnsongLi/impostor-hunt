@@ -1,0 +1,25 @@
+{
+  "name": "impostor-hunt-marketplace",
+  "owner": {
+    "name": "AnsongLi",
+    "url": "https://github.com/AnsongLi"
+  },
+  "plugins": [
+    {
+      "name": "impostor-hunt",
+      "source": "./impostor-hunt",
+      "description": "Hunt the impostor. Spare the honest work. Auto-fires when a turn declares completion and the user's original purpose is recoverable from context. Catches causal impostors — deliverables whose output is surface-correct but produced by a different causal chain than the user's purpose required. 9-step protocol, 15 documented impostor patterns, calibrated verdicts with symmetric pre-mortem, side-findings cap so the primary line stays sharp.",
+      "version": "0.2.0",
+      "category": "audit",
+      "tags": [
+        "audit",
+        "verification",
+        "causal-analysis",
+        "agent-output",
+        "completion-check",
+        "auto-trigger",
+        "review"
+      ]
+    }
+  ]
+}
